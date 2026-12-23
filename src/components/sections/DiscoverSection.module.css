@@ -1,0 +1,550 @@
+/* Section · Discover · #discover (Figma 47:6512) */
+.section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 52px;
+}
+
+.display {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  line-height: var(--lh-display);
+  letter-spacing: var(--ls-display);
+  color: var(--color-text-primary);
+}
+
+/* Header */
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.heading52 {
+  font-size: 52px;
+}
+
+.heading44 {
+  font-size: 44px;
+  white-space: nowrap;
+}
+
+.subtitle {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: var(--lh-body);
+  color: var(--color-text-secondary);
+}
+
+/* Chips (Figma Chip 17:2248 default / 17:2250 selected) */
+.chips {
+  max-width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.chip {
+  flex-shrink: 0;
+  height: 46px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-pill);
+  background: var(--color-fill-default);
+  color: var(--color-text-primary);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: var(--lh-body);
+  white-space: nowrap;
+}
+
+.chipSelected {
+  background: var(--color-surface-inverse);
+  color: var(--color-text-inverse);
+}
+
+/* Category grid */
+.categories {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.categoryRow {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  gap: 18.7px;
+}
+
+.category {
+  position: relative;
+  min-width: 0;
+  height: 280px;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  background: var(--color-surface-card);
+  text-align: left;
+}
+
+.categoryNarrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 4px;
+  padding: 22px 24px;
+}
+
+.categoryWide {
+  grid-column: span 2;
+}
+
+.coverImg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.narrowShade {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 67.857%;
+  background: linear-gradient(to bottom, #0a0e0d00, #0a0e0de6);
+}
+
+.widePhoto {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 33.307%;
+  width: 66.693%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.wideShade {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 33.307%;
+  width: 200px;
+}
+
+.categoryTitle {
+  position: relative;
+  font-size: 44px;
+  white-space: nowrap;
+}
+
+.categoryTitleWide {
+  position: absolute;
+  left: 24px;
+  top: 188px;
+  font-size: 52px;
+  white-space: nowrap;
+}
+
+.categoryShows {
+  position: relative;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: var(--lh-body);
+  color: var(--color-text-on-photo);
+  white-space: nowrap;
+}
+
+.wideShows {
+  position: absolute;
+  left: 24px;
+  top: 240px;
+}
+
+/* Blocks: Fresh episodes / Kothok Originals */
+.block {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 31px;
+}
+
+.episodeRow {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: 18.7px;
+}
+
+.episode {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  overflow: hidden;
+}
+
+.episodeCover {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 364 / 205;
+  padding: 10px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+.episodePhoto {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  border-radius: 18px;
+  pointer-events: none;
+}
+
+.length {
+  position: relative;
+  padding: 4px 8px;
+  border-radius: 9px;
+  background: #0f1614d9;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: var(--lh-body);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+
+.episodeText {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  line-height: var(--lh-body);
+}
+
+.episodeTitle {
+  width: 100%;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.episodeMeta {
+  width: 100%;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.originalsHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.originalsNote {
+  padding-top: 14px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: var(--lh-body);
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+}
+
+.originalsRow {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: center;
+  gap: 18px;
+}
+
+.original {
+  position: relative;
+  min-width: 0;
+  height: 440px;
+  padding: 25.5px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 13.5px;
+  overflow: hidden;
+  border-radius: 22px;
+  background: var(--color-surface-card);
+}
+
+.originalLarge {
+  grid-column: span 2;
+}
+
+.originalShade {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 63.636%;
+  background: linear-gradient(to bottom, #0a0e0d00, #0a0e0deb);
+}
+
+.originalTitle,
+.originalTitleLarge {
+  position: relative;
+  width: 100%;
+}
+
+.originalTitle {
+  font-size: 32px;
+}
+
+.originalTitleLarge {
+  font-size: 52px;
+}
+
+.originalDay {
+  position: relative;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: var(--lh-body);
+  color: var(--color-text-on-photo);
+  white-space: nowrap;
+}
+
+/* ================= Responsive ================= */
+
+@media (max-width: 1440px) {
+  .categoryTitle {
+    font-size: 34px;
+    white-space: normal;
+  }
+
+  .categoryTitleWide {
+    top: auto;
+    bottom: 42px;
+    font-size: 46px;
+  }
+
+  .wideShows {
+    top: auto;
+    bottom: 22px;
+  }
+
+  .original {
+    height: 400px;
+  }
+
+  .originalTitle {
+    font-size: 24px;
+  }
+
+  .originalTitleLarge {
+    font-size: 44px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .section {
+    gap: 44px;
+  }
+
+  .heading52 {
+    font-size: 42px;
+  }
+
+  .heading44 {
+    font-size: 36px;
+  }
+
+  .subtitle {
+    font-size: 17px;
+  }
+
+  .block {
+    gap: 24px;
+  }
+
+  .categories {
+    gap: 16px;
+  }
+
+  .categoryRow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .category {
+    height: 240px;
+  }
+
+  .categoryTitle {
+    font-size: 36px;
+  }
+
+  .originalTitle {
+    font-size: 28px;
+  }
+
+  .episodeRow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 16px;
+  }
+
+  .originalsHeader {
+    flex-wrap: wrap;
+    gap: 4px 20px;
+  }
+
+  .originalsNote {
+    padding-top: 10px;
+  }
+
+  .originalsRow {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .originalLarge {
+    grid-column: span 3;
+  }
+
+  .original {
+    height: 340px;
+  }
+}
+
+@media (max-width: 640px) {
+  .section {
+    gap: 36px;
+  }
+
+  .header {
+    white-space: normal;
+  }
+
+  .heading52 {
+    font-size: 32px;
+  }
+
+  .heading44 {
+    font-size: 30px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .chips {
+    gap: 8px;
+  }
+
+  .chip {
+    height: 40px;
+    padding: 0 16px;
+    font-size: 14px;
+  }
+
+  .categories,
+  .categoryRow {
+    gap: 12px;
+  }
+
+  .categoryRow {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .categoryWide {
+    grid-column: auto;
+  }
+
+  .category {
+    height: 200px;
+  }
+
+  .categoryNarrow {
+    padding: 18px 20px;
+  }
+
+  .categoryTitle {
+    font-size: 32px;
+  }
+
+  .categoryTitleWide {
+    left: 20px;
+    bottom: 40px;
+    font-size: 36px;
+  }
+
+  .wideShows {
+    left: 20px;
+    bottom: 18px;
+  }
+
+  /* Fresh episodes + Originals: swipeable rows */
+  .episodeRow,
+  .originalsRow {
+    display: flex;
+    align-items: stretch;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+
+  .episode {
+    flex: 0 0 min(280px, 80%);
+    scroll-snap-align: start;
+  }
+
+  .originalsHeader {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .originalsNote {
+    padding-top: 0;
+    font-size: 14px;
+  }
+
+  .original {
+    flex: 0 0 220px;
+    height: 320px;
+    padding: 20px 18px;
+    gap: 8px;
+    scroll-snap-align: start;
+  }
+
+  .originalLarge {
+    flex-basis: min(300px, 85%);
+  }
+
+  .originalTitle {
+    font-size: 24px;
+  }
+
+  .originalTitleLarge {
+    font-size: 34px;
+  }
+}

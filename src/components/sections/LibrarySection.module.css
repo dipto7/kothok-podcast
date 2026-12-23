@@ -1,0 +1,292 @@
+.section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 44px;
+}
+
+.header {
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.titleBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.title {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  font-size: 52px;
+  line-height: var(--lh-display);
+  letter-spacing: var(--ls-display);
+  color: var(--color-text-primary);
+}
+
+.subtitle {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: var(--lh-body);
+  color: var(--color-text-secondary);
+}
+
+.stack {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 31px;
+}
+
+.stackTitle {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  font-size: 44px;
+  line-height: var(--lh-display);
+  letter-spacing: var(--ls-display);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+
+.row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 18.7px;
+}
+
+/* Finish listening */
+.episode {
+  position: relative;
+  flex: 0 1 364px;
+  min-width: 0;
+  padding: 185px 8px 13.5px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 28px;
+  overflow: hidden;
+}
+
+.episodePhoto {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 205px;
+  max-width: none;
+  object-fit: cover;
+  border-radius: 18px;
+  pointer-events: none;
+}
+
+.progressInset {
+  position: relative;
+  width: calc(100% - 6px);
+  padding-left: 14px;
+  display: flex;
+}
+
+.progress {
+  width: 100%;
+  height: 6px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--color-fill-bright);
+}
+
+.progressDone {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--color-surface-inverse);
+}
+
+.episodeText {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 3.5px;
+  line-height: var(--lh-body);
+  white-space: nowrap;
+}
+
+.episodeTitle {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.episodeMeta {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+/* Playlists */
+.playlist {
+  flex: 0 1 364px;
+  min-width: 0;
+  padding-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  overflow: hidden;
+}
+
+.covers {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  background: var(--color-surface-card);
+}
+
+.cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  max-width: none;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.playlistText {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  line-height: var(--lh-body);
+  white-space: nowrap;
+}
+
+.playlistTitle {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.playlistMeta {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1440px) {
+  .title {
+    font-size: 44px;
+  }
+
+  .stackTitle {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .section {
+    gap: 36px;
+  }
+
+  .stack {
+    gap: 24px;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+
+  .stackTitle {
+    font-size: 32px;
+  }
+
+  .titleBlock,
+  .stackTitle {
+    white-space: normal;
+  }
+
+  /* 4 cards → 2 columns */
+  .row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 24px 16px;
+  }
+
+  .episode,
+  .playlist {
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .section {
+    gap: 28px;
+  }
+
+  .stack {
+    gap: 18px;
+  }
+
+  .title {
+    font-size: 30px;
+  }
+
+  .stackTitle {
+    font-size: 28px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  /* Horizontal scroll rows */
+  .row {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+
+  .row::-webkit-scrollbar {
+    display: none;
+  }
+
+  .episode,
+  .playlist {
+    flex: 0 0 min(280px, 78%);
+    width: auto;
+    scroll-snap-align: start;
+  }
+
+  .episode {
+    padding-top: 150px;
+  }
+
+  .episodePhoto {
+    height: 170px;
+  }
+
+  .playlist {
+    padding-bottom: 4px;
+  }
+}

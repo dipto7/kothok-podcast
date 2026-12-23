@@ -1,0 +1,377 @@
+.section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 44px;
+}
+
+.header {
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.titleBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.title {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  font-size: 52px;
+  line-height: var(--lh-display);
+  letter-spacing: var(--ls-display);
+  color: var(--color-text-primary);
+}
+
+.subtitle {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: var(--lh-body);
+  color: var(--color-text-secondary);
+}
+
+.form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 27px;
+}
+
+.row {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.column {
+  flex: 0 1 896px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: var(--lh-body);
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+}
+
+/* Topic chips */
+.topicStack {
+  width: 396px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.chips {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.chip {
+  flex-shrink: 0;
+  height: 46px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-pill);
+  background: var(--color-fill-default);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: var(--lh-body);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+
+.chipSelected {
+  background: var(--color-surface-inverse);
+  color: var(--color-text-inverse);
+}
+
+/* Fields */
+.fieldsStack {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+}
+
+.fieldRow {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.fieldGroup {
+  flex: 0 1 440px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.field {
+  width: 100%;
+  height: 60px;
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-radius: var(--radius-md);
+  background: var(--color-fill-subtle);
+  cursor: text;
+}
+
+.field img {
+  flex-shrink: 0;
+}
+
+/* Focus = Field variant 17:2257: 1.5px inside stroke in --color-border-focus */
+.field:focus-within,
+.message:focus {
+  box-shadow: inset 0 0 0 1.5px var(--color-border-focus);
+}
+
+.input {
+  flex: 1 0 0;
+  min-width: 1px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: var(--lh-body);
+  color: var(--color-text-primary);
+}
+
+.input::placeholder,
+.message::placeholder {
+  color: var(--color-text-primary);
+  opacity: 1;
+}
+
+.messageGroup {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.message {
+  width: 100%;
+  height: 181px;
+  padding: 18px 20px;
+  resize: none;
+  border-radius: var(--radius-md);
+  background: var(--color-fill-subtle);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: var(--lh-body);
+  color: var(--color-text-primary);
+}
+
+/* Other ways card */
+.card {
+  flex: 0 1 576px;
+  min-width: 0;
+  height: 301px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 34px;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  background: var(--color-surface-card);
+}
+
+.cardTop {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.cardTitle {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: var(--lh-display);
+  letter-spacing: var(--ls-display);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+
+.way {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.wayIcon {
+  flex-shrink: 0;
+  margin-top: 10px;
+}
+
+.wayText {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  line-height: var(--lh-body);
+  white-space: nowrap;
+}
+
+.wayTitle {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.wayMeta {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+/* Primary button */
+.submit {
+  flex-shrink: 0;
+  height: 60px;
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-inverse);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: var(--lh-body);
+  color: var(--color-text-inverse);
+  white-space: nowrap;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1440px) {
+  .title {
+    font-size: 44px;
+  }
+
+  .row {
+    gap: 24px;
+  }
+
+  .card {
+    min-width: 320px;
+  }
+
+  .wayText {
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 1024px) {
+  .section {
+    gap: 32px;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+
+  .titleBlock {
+    white-space: normal;
+  }
+
+  /* Form on top, "Other ways" card below */
+  .row {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .column,
+  .card {
+    flex: none;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .card {
+    height: auto;
+    gap: 28px;
+  }
+
+  .chips {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 640px) {
+  .title {
+    font-size: 30px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .column {
+    gap: 24px;
+  }
+
+  .topicStack {
+    width: 100%;
+  }
+
+  .fieldsStack {
+    gap: 18px;
+  }
+
+  .fieldRow {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .fieldGroup {
+    flex: none;
+    width: 100%;
+  }
+
+  .card {
+    padding: 22px;
+    gap: 24px;
+  }
+
+  .cardTop {
+    gap: 24px;
+  }
+
+  .cardTitle {
+    font-size: 30px;
+  }
+
+  .submit {
+    width: 100%;
+  }
+}

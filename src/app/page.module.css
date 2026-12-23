@@ -1,0 +1,94 @@
+/* Landing frame: 1920 wide, 16px gutters, 280px sidebar, 1592px column */
+.page {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.column {
+  flex: 1;
+  min-width: 0;
+  max-width: 1592px;
+  padding-bottom: 24px;
+  background: var(--color-surface-base);
+  border-radius: var(--radius-2xl);
+  overflow: clip;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 120px;
+  padding-bottom: 72px;
+}
+
+/* Every section after Home sits 40px in from the column edges, 120px apart */
+.sections {
+  display: flex;
+  flex-direction: column;
+  gap: 120px;
+  padding: 0 40px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1440px) {
+  .content,
+  .sections {
+    gap: 96px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .page {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .column {
+    max-width: none;
+    border-radius: var(--radius-xl);
+  }
+
+  .content,
+  .sections {
+    gap: 80px;
+  }
+
+  .content {
+    padding-bottom: 48px;
+  }
+
+  .sections {
+    padding: 0 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .page {
+    gap: 8px;
+    padding: 8px;
+  }
+
+  .column {
+    border-radius: var(--radius-lg);
+    padding-bottom: 12px;
+  }
+
+  .content,
+  .sections {
+    gap: 64px;
+  }
+
+  .content {
+    padding-bottom: 32px;
+  }
+
+  .sections {
+    padding: 0 16px;
+  }
+}

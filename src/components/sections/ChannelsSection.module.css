@@ -1,0 +1,391 @@
+/* Section · Channels · #channels (Figma 47:6569) */
+.section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 48px;
+}
+
+.display {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  line-height: var(--lh-display);
+  letter-spacing: var(--ls-display);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.heading52 {
+  font-size: 52px;
+}
+
+.heading44 {
+  font-size: 44px;
+}
+
+.subtitle {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: var(--lh-body);
+  color: var(--color-text-secondary);
+}
+
+/* Channel cards */
+.grid {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+}
+
+.row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 18.7px;
+}
+
+.rowFeatured {
+  gap: 19px;
+}
+
+.channel {
+  position: relative;
+  flex: 0 1 364px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px 20px 24px 22px;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  background: var(--color-surface-card);
+}
+
+.large {
+  flex-basis: 746px;
+  height: 360px;
+}
+
+.tall {
+  height: 360px;
+}
+
+.short {
+  height: 300px;
+}
+
+.channelImg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.shade {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 90px;
+  height: 270px;
+  background: linear-gradient(to bottom, #0a0e0d00, #0a0e0df2);
+}
+
+.short .shade {
+  top: 75px;
+  height: 225px;
+}
+
+.follow {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: #0a0e0d99;
+}
+
+.channelText {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 11.5px;
+  white-space: nowrap;
+}
+
+.large .channelText {
+  gap: 10.5px;
+}
+
+.channelName {
+  font-size: 36px;
+}
+
+.channelNameLarge {
+  font-size: 52px;
+}
+
+.channelMeta {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: var(--lh-body);
+  color: var(--color-text-on-photo);
+}
+
+/* Official voices */
+.block {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 31px;
+}
+
+.brands {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.brand {
+  flex: 0 1 364px;
+  min-width: 0;
+  height: 88px;
+  padding: 0 10px 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-card);
+}
+
+.brandImg {
+  flex-shrink: 0;
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+}
+
+.brandText {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  line-height: var(--lh-body);
+  white-space: nowrap;
+}
+
+.brandName {
+  width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.brandFollowers {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1440px) {
+  .heading52 {
+    font-size: 44px;
+  }
+
+  .heading44 {
+    font-size: 38px;
+  }
+
+  .channelNameLarge {
+    font-size: 44px;
+  }
+
+  .channelName {
+    font-size: 26px;
+  }
+
+  .channel {
+    padding: 18px 18px 22px 20px;
+  }
+
+  .channelText {
+    max-width: 100%;
+  }
+
+  .channelName,
+  .channelNameLarge,
+  .channelMeta {
+    white-space: normal;
+  }
+
+  .channelMeta {
+    font-size: 14px;
+  }
+
+  /* Official voices: 4 → 2 columns */
+  .brands {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 18px;
+  }
+
+  .brands > .row {
+    display: contents;
+  }
+}
+
+@media (max-width: 1024px) {
+  .section {
+    gap: 36px;
+  }
+
+  .heading52 {
+    font-size: 36px;
+  }
+
+  .heading44 {
+    font-size: 32px;
+  }
+
+  .header,
+  .display {
+    white-space: normal;
+  }
+
+  .block {
+    gap: 24px;
+  }
+
+  /* Channel grid → 2 columns, the big card spans both */
+  .grid {
+    gap: 16px;
+  }
+
+  .row,
+  .rowFeatured {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .large {
+    grid-column: 1 / -1;
+  }
+
+  .tall {
+    height: 320px;
+  }
+
+  .short {
+    height: 280px;
+  }
+
+  .tall .shade,
+  .short .shade {
+    top: auto;
+    bottom: 0;
+    height: 75%;
+  }
+
+  .channelNameLarge {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 640px) {
+  .section {
+    gap: 28px;
+  }
+
+  .heading52 {
+    font-size: 30px;
+  }
+
+  .heading44 {
+    font-size: 28px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .row,
+  .rowFeatured {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .large,
+  .tall {
+    height: 280px;
+  }
+
+  .short {
+    height: 240px;
+  }
+
+  .large .shade {
+    top: auto;
+    bottom: 0;
+    height: 75%;
+  }
+
+  .channel {
+    padding: 16px 16px 20px 18px;
+  }
+
+  .follow {
+    top: 16px;
+    right: 16px;
+  }
+
+  .channelNameLarge {
+    font-size: 34px;
+  }
+
+  .channelName {
+    font-size: 28px;
+  }
+
+  .brands {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .brand {
+    height: 80px;
+  }
+
+  .brandImg {
+    width: 56px;
+    height: 56px;
+  }
+}

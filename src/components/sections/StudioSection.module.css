@@ -1,0 +1,281 @@
+.section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  align-items: flex-start;
+  container-type: inline-size;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+  white-space: nowrap;
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  font-size: 52px;
+  line-height: var(--lh-display);
+  letter-spacing: var(--ls-display);
+  color: var(--color-text-primary);
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: var(--lh-body);
+  color: var(--color-text-secondary);
+}
+
+/* Stat cards */
+.stats {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18.7px;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 22px 23px;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  background: var(--color-surface-card);
+}
+
+.cardStack {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  align-items: flex-start;
+}
+
+.cardLabel {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: var(--lh-body);
+  color: var(--color-text-secondary);
+}
+
+.cardValue {
+  margin: 0;
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  font-size: 64px;
+  line-height: var(--lh-display);
+  letter-spacing: var(--ls-display);
+  color: var(--color-text-primary);
+}
+
+.cardNote {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: var(--lh-body);
+  color: var(--color-text-secondary);
+}
+
+/* Plays by day chart */
+.playsByDay {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  align-items: flex-start;
+}
+
+.chartTitle {
+  margin: 0;
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  font-size: 44px;
+  line-height: var(--lh-display);
+  letter-spacing: var(--ls-display);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+
+.chart {
+  width: 100%;
+  display: flex;
+  gap: 61px;
+  align-items: flex-end;
+  padding: 36px 48px;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  background: var(--color-surface-card);
+}
+
+.column {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+}
+
+.columnStack {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+
+.plays {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: var(--lh-body);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+
+.bar,
+.barToday {
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 150px;
+  border-radius: var(--radius-sm);
+  background: var(--color-fill-strong);
+}
+
+.barToday {
+  background: var(--color-accent-default);
+}
+
+.day {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: var(--lh-body);
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1440px) {
+  .header {
+    width: 100%;
+    white-space: normal;
+  }
+
+  .title {
+    font-size: 44px;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cardValue {
+    font-size: min(64px, calc(12cqw - 14px));
+  }
+
+  .chartTitle {
+    font-size: 40px;
+  }
+
+  .chart {
+    gap: 32px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .section {
+    gap: 28px;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .playsByDay {
+    gap: 20px;
+  }
+
+  .chartTitle {
+    font-size: 32px;
+  }
+
+  .chart {
+    gap: 16px;
+    padding: 28px 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .section {
+    gap: 24px;
+  }
+
+  .title {
+    font-size: 30px;
+  }
+
+  .stats {
+    gap: 12px;
+  }
+
+  .card {
+    gap: 8px;
+    padding: 16px 14px;
+  }
+
+  .cardStack {
+    gap: 6px;
+  }
+
+  .cardLabel {
+    font-size: 14px;
+  }
+
+  .cardValue {
+    font-size: min(40px, calc(12.5cqw - 11px));
+  }
+
+  .cardNote {
+    font-size: 13px;
+  }
+
+  .chartTitle {
+    font-size: 28px;
+  }
+
+  .chart {
+    gap: 6px;
+    padding: 20px 12px;
+  }
+
+  .column {
+    gap: 10px;
+  }
+
+  .columnStack {
+    gap: 6px;
+  }
+
+  .plays,
+  .day {
+    font-size: 12px;
+  }
+}

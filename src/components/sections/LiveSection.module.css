@@ -1,0 +1,358 @@
+.section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 36px;
+}
+
+.header {
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.titleBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.title {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  font-size: 52px;
+  line-height: var(--lh-display);
+  letter-spacing: var(--ls-display);
+  color: var(--color-text-primary);
+}
+
+.subtitle {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: var(--lh-body);
+  color: var(--color-text-secondary);
+}
+
+.row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+/* Feature card */
+.feature {
+  position: relative;
+  flex: 0 1 986px;
+  min-width: 0;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 252px;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  background: var(--color-text-inverse);
+}
+
+.featureImage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.shade {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 120px;
+  height: 420px;
+  background: linear-gradient(to bottom, #0a0e0d00, #0a0e0df2);
+}
+
+.liveBadge {
+  position: relative;
+  width: 108px;
+  height: 36px;
+  padding: 8px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: var(--color-status-live);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: var(--lh-body);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+
+.featureBody {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.featureTitle {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  font-size: 72px;
+  line-height: var(--lh-display);
+  letter-spacing: var(--ls-display);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+
+.featureFooter {
+  width: 100%;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.featureMeta {
+  padding-top: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: var(--lh-body);
+  color: var(--color-text-on-photo);
+  white-space: nowrap;
+}
+
+.btnPrimary {
+  flex-shrink: 0;
+  height: 52px;
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-inverse);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: var(--lh-body);
+  color: var(--color-text-inverse);
+  white-space: nowrap;
+}
+
+/* Rooms column */
+.rooms {
+  flex: 0 1 508px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.room {
+  width: 100%;
+  padding: 23px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 26.5px;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  background: var(--color-surface-card);
+}
+
+.roomText {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4.5px;
+  line-height: var(--lh-body);
+  white-space: nowrap;
+}
+
+.roomTitle {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.roomMeta {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.roomFooter {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.avatars {
+  position: relative;
+  width: 136px;
+  height: 48px;
+  flex-shrink: 0;
+}
+
+.avatar {
+  position: absolute;
+  top: 0;
+  width: 48px;
+  height: 48px;
+  border: 3px solid var(--color-surface-card);
+  border-radius: var(--radius-pill);
+}
+
+.avatar img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  border-radius: var(--radius-pill);
+  pointer-events: none;
+}
+
+.btnSecondary {
+  flex-shrink: 0;
+  height: 44px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-fill-strong);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: var(--lh-body);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1440px) {
+  .title {
+    font-size: 44px;
+  }
+
+  .featureTitle {
+    font-size: 60px;
+  }
+
+  .feature {
+    gap: 200px;
+  }
+
+  .rooms {
+    min-width: 300px;
+  }
+
+  .featureMeta {
+    white-space: normal;
+  }
+}
+
+@media (max-width: 1024px) {
+  .section {
+    gap: 28px;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+
+  .titleBlock {
+    white-space: normal;
+  }
+
+  /* Stage card on top, rooms below */
+  .row {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .feature,
+  .rooms {
+    flex: none;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .rooms {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* odd room out spans the full row */
+  .room:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  .featureTitle {
+    font-size: 52px;
+  }
+
+  .feature {
+    gap: 160px;
+  }
+}
+
+@media (max-width: 640px) {
+  .title {
+    font-size: 30px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .feature {
+    padding: 20px;
+    gap: 120px;
+  }
+
+  .shade {
+    top: auto;
+    bottom: 0;
+    height: 85%;
+  }
+
+  .featureTitle {
+    font-size: 38px;
+  }
+
+  .featureFooter {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .featureMeta {
+    padding-top: 0;
+  }
+
+  .rooms {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .room:last-child:nth-child(odd) {
+    grid-column: auto;
+  }
+
+  .room {
+    padding: 20px;
+    gap: 20px;
+  }
+}
