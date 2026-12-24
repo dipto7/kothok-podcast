@@ -1,5 +1,4 @@
 import Sidebar from "@/components/Sidebar";
-import PlayerBar from "@/components/PlayerBar";
 import HomeSection from "@/components/sections/HomeSection";
 import DiscoverSection from "@/components/sections/DiscoverSection";
 import ChannelsSection from "@/components/sections/ChannelsSection";
@@ -31,7 +30,6 @@ export default function Landing() {
             <ContactSection />
           </div>
         </div>
-        <PlayerBar />
       </main>
     </div>
   );

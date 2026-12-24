@@ -16,7 +16,7 @@ Open http://localhost:3000.
 ## Structure
 
 - `src/app/` — layout, global design tokens (`globals.css`), page shell
-- `src/components/` — `Sidebar`, `PlayerBar`, shared `Waveform`
+- `src/components/` — `Sidebar`, shared `Waveform`
 - `src/components/sections/` — one component per landing section (Home, Discover, Channels, Live, Library, Create channel, Studio, Premium, About, Contact)
 - `public/assets/` — images and icons exported from Figma
 
